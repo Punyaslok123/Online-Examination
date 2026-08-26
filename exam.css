@@ -1,0 +1,135 @@
+.exam-layout {
+  display: flex;
+  gap: 20px;
+  width: 900px;
+  margin: 50px auto;
+}
+
+.status-panel {
+  width: 220px;
+  background: #f4f4f4;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.exam-main {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+label {
+  display: block;          
+  margin: 10px 0;
+  padding: 10px;
+  background: #f7f9fc;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+label input {
+  margin-right: 10px;
+}
+.palette {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.palette button {
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Color codes */
+.not-visited {
+  background: #ccc;        /* Gray */
+}
+
+.answered {
+  background: #28a745;     /* Green */
+  color: white;
+}
+
+.review {
+  background: #fd7e14;     /* Orange */
+  color: white;
+}
+/* Question fade animation */
+#questionBox {
+  animation: fadeQuestion 0.4s ease;
+}
+
+@keyframes fadeQuestion {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Option hover effect */
+label {
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+label:hover {
+  background: #eef6ff;
+  transform: translateX(4px);
+}
+
+/* Palette button animation */
+.palette button {
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.palette button:hover {
+  transform: scale(1.05);
+}
+@media (max-width: 900px) {
+  .exam-layout {
+    flex-direction: column;
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .status-panel {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .palette {
+    grid-template-columns: repeat(8, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .palette {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .navigation {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navigation button {
+    width: 100%;
+  }
+}
+
+
+

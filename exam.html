@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exam</title>
+  <link rel="stylesheet" href="assets/css/exam.css">
+</head>
+<body>
+
+<div class="exam-layout">
+
+  <div class="status-panel">
+    <h4>Status</h4>
+    <p>Answered: <span id="answeredCount">0</span></p>
+    <p>Not Answered: <span id="notAnsweredCount">0</span></p>
+    <p>Marked for Review: <span id="reviewCount">0</span></p>
+    <button onclick="markForReview()">Mark for Review</button>
+    <hr>
+    <h4>Question Palette</h4>
+    <div id="palette" class="palette"></div>
+
+  </div>
+
+  <div class="exam-main">
+    <div class="header">
+      <span id="user"></span>
+      <span id="timer"></span>
+    </div>
+
+    <div id="questionBox"></div>
+
+    <div class="navigation">
+      <button onclick="prevQuestion()">Previous</button>
+      <button onclick="nextQuestion()">Next</button>
+      <button onclick="submitExam()">Submit</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/storage.js"></script>
+<script src="assets/js/timer.js"></script>
+<script src="assets/js/navigation.js"></script>
+<script src="assets/js/exam.js"></script>
+</body>
+</html>

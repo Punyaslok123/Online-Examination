@@ -1,0 +1,27 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files (if added later)
+.env
+
+# Node modules (future proof)
+node_modules/
+
+# Build / cache folders (future)
+dist/
+build/
+
+# Backup files
+*~

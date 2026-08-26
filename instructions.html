@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Instructions</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2 id="examTitle"></h2>
+  <ul id="instructionsList"></ul>
+  <button onclick="startExam()">Start Exam</button>
+</div>
+
+<script>
+  const subject = localStorage.getItem("subject");
+
+  const titles = {
+    js: "JavaScript Examination",
+    python: "Python Examination",
+    java: "Java Examination",
+    oops: "OOPS Examination",
+    aiml: "AI & ML Examination"
+  };
+
+  document.getElementById("examTitle").innerText = titles[subject];
+
+  document.getElementById("instructionsList").innerHTML = `
+    <li>Total Questions: 15</li>
+    <li>Time Limit: 15 Minutes</li>
+    <li>Each question carries 1 mark</li>
+    <li>No page refresh allowed</li>
+    <li>Auto-submit on timeout</li>
+  `;
+
+  function startExam() {
+    window.location.href = "exam.html";
+  }
+</script>
+
+</body>
+</html>
